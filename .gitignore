@@ -1,0 +1,5 @@
+# 預設全部擋掉，只放行下面三個檔案，避免誤傳 PDF、截圖或筆記
+*
+!.gitignore
+!index.html
+!.nojekyll
